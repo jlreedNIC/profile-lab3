@@ -10,48 +10,47 @@
         <nav>
             <div class="nav_container">
                 <div class="nav_child">
-                    <a class="link" href="index.html">Home</a>
+                    <a class="nav_child" href="index.html">Home</a>
                 </div>
                 <div class="nav_child">
-                    <a class="link" href="about.html">About</a>
+                    <a class="nav_child" href="about.html">About</a>
                 </div>
                 <div class="nav_child">
-                    <a class="link" href="portfolio.html">Portfolio</a>
+                    <a class="nav_child" href="portfolio.html">Portfolio</a>
                 </div>
-                <div class="nav_child" style="background-color: rgb(172, 172, 172);">
-                    <a class="link" style="color: black" href="contact.html">Contact</a>
+                <div class="nav_child">
+                    <a class="nav_child" href="contact.html">Contact</a>
                 </div>
             </div>
         </nav>
 
-        <h1>
-            Contact me at your own peril
-        </h1>
-        <p>
-            <form>
-                <label for="fname">First name:</label>
-                <input type="text" id="fname" name="fname"><br><br>
-                <label for="lname">Last name:</label>
-                <input type="text" id="lname" name="lname"><br><br>
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email"><br><br>
-                <label for="ctext">Message:</label><br>
-                <textarea id="subject" name="ctext" placeholder="Write something.." style="height:100px"></textarea>
-
-                <input type="submit" value="Submit">
-            </form>
-        </p>
-
-        <div class="mapouter">
-            <div class="gmap_canvas">
-                <iframe width="600" height="500" id="gmap_canvas" src="https://maps.google.com/maps?q=Priest%20River,%20ID&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0">
-                </iframe>
-                <a href="https://fmovies-online.net">fmovies</a><br>
-                <style>.mapouter{position:relative;text-align:right;height:500px;width:600px;}</style>
-                <a href="https://www.embedgooglemap.net"></a>
-                <style>.gmap_canvas {overflow:hidden;background:none!important;height:500px;width:600px;}</style>
-            </div>
+        <div class="class_panel">
+            <h1>Contact</h1>
+            <p>
+                You may contact me at your own peril.
+            </p>
         </div>
+
+        <main class="container">
+            <div >
+                <form class="contact-form">
+                    <label for="fname">Name</label>
+                    <input type="text" id="fname" name="fname" placeholder="Your name">
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com">
+                    
+                    <label for="ctext">Message:</label>
+                    <textarea id="subject" name="ctext" placeholder="What do you want to tell me?" style="height:100px"></textarea>
+
+                    <button type="submit" value="Submit">Submit</button>
+                </form>
+            </div>
+
+            
+
+        </main>
+        
 
         <footer>
             <div class="nav_container">
