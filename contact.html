@@ -1,68 +1,58 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>
-            Contact
-        </title>
+        <title>Contact Me</title>
         <link rel="stylesheet" href="myStyle.css">
+        <script src="https://kit.fontawesome.com/9129363c04.js" crossorigin="anonymous"></script>
     </head>
     <body>
+
         <nav>
-            <div class="nav_container">
-                <div class="nav_child">
-                    <a class="nav_child" href="index.html">Home</a>
-                </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="about.html">About</a>
-                </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="portfolio.html">Portfolio</a>
-                </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="contact.html">Contact</a>
+            <div class="sidebar">
+                <div class="sidebar-inner">
+                    <a class="nav-child" href="index.html">Home</a>
+                    <a class="nav-child" href="research_projects.html">Research Projects</a>
+                    <a class="nav-child" href="portfolio.html">Classes</a>
+                    <a class="nav-child" href="contact.html">Personal Projects</a>
+                    <a class="nav-child" href="contact.html">CV</a>
                 </div>
             </div>
         </nav>
 
         <div class="class_panel">
-            <h1>Contact</h1>
-            <p>
-                You may contact me at your own peril.
-            </p>
+            <h1>> input(contact_info)</h1>
+            <p style="color: red;">> ERROR: Message not received!</p>
         </div>
 
         <main class="container">
             <div >
                 <form class="contact-form">
                     <label for="fname">Name</label>
-                    <input type="text" id="fname" name="fname" placeholder="Your name">
+                    <input type="text" id="fname" name="fname" placeholder="Your name" required>
                     
                     <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" placeholder="your@email.com">
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
                     
                     <label for="ctext">Message:</label>
-                    <textarea id="subject" name="ctext" placeholder="What do you want to tell me?" style="height:100px"></textarea>
+                    <textarea id="subject" name="ctext" placeholder="What do you want to tell me?" style="height:100px" required></textarea>
 
                     <button type="submit" value="Submit">Submit</button>
                 </form>
             </div>
-
-            
-
         </main>
         
 
         <footer>
-            <div class="nav_container">
-                <div class="nav_child">
-                    <a class="link" href="terms.html">Terms and Conditions</a>
-                </div>
-                <div class="nav_child">
-                    <a class="link" href="privacy.html">Privacy Policy</a>
-                </div>
-                <div class="nav_child">
-                    <a class="link" href="cookies.html">Cookie Policy</a>
-                </div>
+            <div class="sidebar-bottom">
+                <a class="nav-child" href="contact.html" style="padding: 10px;">
+                    <i class="fa-solid fa-envelope">Contact</i>
+                </a>
+                <a class="nav-child" href="privacy.html" style="padding: 10px;">
+                    <i class="fa-solid fa-user-secret">Privacy</i>
+                </a>
+                <a class="nav-child" href="cookies.html" style="padding: 10px;">
+                    <i class="fa-solid fa-cookie-bite" >Cookies</i>
+                </a>
             </div>
         </footer>
     </body>
