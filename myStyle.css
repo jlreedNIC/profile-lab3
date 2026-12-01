@@ -72,6 +72,11 @@ body{
     color: #f8fafc;
 }
 
+.link:hover {
+    text-decoration: underline;
+    color:#38BDF8;
+}
+
 .list-marker li::marker {
     content: '- ';
 }
