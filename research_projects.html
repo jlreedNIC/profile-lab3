@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Research Projects</title>
+        <link rel="stylesheet" href="myStyle.css">
+        <script src="https://kit.fontawesome.com/9129363c04.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+
+        <nav>
+            <div class="sidebar">
+                <div class="sidebar-inner">
+                    <a class="nav-child" href="index.html">Home</a>
+                    <a class="nav-child" href="research_projects.html">Research Projects</a>
+                    <a class="nav-child" href="portfolio.html">Classes</a>
+                    <a class="nav-child" href="contact.html">Personal Projects</a>
+                    <a class="nav-child" href="contact.html">CV</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="class_panel">
+            <h1>> print(jordan_reed.research)</h1>
+        </div>
+
+
+        <main class="container">
+            <div class="timeline">
+                <div class="timeline-container">
+                    <article class="timeline-content">
+                        <header>
+                            <h3>Analyzing Explainable AI Models on Valley Fever Incidence</h3>
+                            <time class="timeline-date">May 2026</time>
+                        </header>
+
+                        <p style="color: #94A3B8; padding-top: 1rem;">Funding: University of Idaho</p>
+
+                        <p>
+                            Abstract to come.
+                        </p>
+
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/jlreedNIC/ai-masters-project" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a class="project-link is-disabled" href="" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span>Paper (publishing in progress)</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="timeline-container">
+                    <article class="timeline-content">
+                        <header>
+                            <h3>Climate Similarity for Downy Mildew</h3>
+                            <time class="timeline-date">Summer 2025</time>
+                        </header>
+
+                        <p style="color: #94A3B8; padding-top: 1rem;">Funding: University of Idaho</p>
+
+                        <p>
+                            Abstract to come.
+                        </p>
+
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/jlreedNIC/climate-research-2025" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a class="project-link is-disabled" href="" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span>Paper</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="timeline-container">
+                    <article class="timeline-content">
+                        <header>
+                            <h3>Analyzing AI Models on 3D Point Cloud Data</h3>
+                            <time class="timeline-date">Summer 2024-2025</time>
+                        </header>
+
+                        <p style="color: #94A3B8; padding-top: 1rem;">Funding: NASA Idaho Space Grant Consortium & University of Idaho</p>
+
+                        <p>
+                            Point clouds are unordered sets of points that can be used to represent 3D objects. Using point clouds to identify defects in manufactured parts is an area that is still being researched. This research aims to identify artificial intelligence architectures that can effectively work with point clouds for defect detection in aerospace manufacturing. Background segmentation was selected as a representative task for evaluating these architectures. Three model architectures were analyzed (a fully connected neural network, a convolutional neural network, and PointNet). The architectures were tested on the ScanObjectNN dataset containing noisy point clouds. Out of all the methods tested, the PointNet model performed the best, working well with point cloud data and extracting meaningful information. Further research is required to identify a more optimal dataset for the use case, as well as evaluating other model architectures that can be used with point clouds. 
+                        </p>
+
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/jlreedNIC/nasa-research" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a class="project-link" href="https://ieeexplore.ieee.org/document/11039428" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span>Paper</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="timeline-container">
+                    <article class="timeline-content">
+                        <header>
+                            <h3>Image Segmentation on Proliferating Retinal Cells</h3>
+                            <time class="timeline-date">Summer 2023</time>
+                        </header>
+
+                        <p style="color: #94A3B8; padding-top: 1rem;">Funding: Institutional Development Award (IDeA) from the National Institute of General Medical Sciences of the National Institutes of Health under Grant #P20GM103408.</p>
+                        <p style="color: #94A3B8;">Authors: Jordan Reed, Dr. Diana Mitchell, Dr. S. Seth Long</p>
+
+                        <p>
+                            Zebrafish have the remarkable ability to regenerate their retina after injury through Muller glia, which are responsible for giving rise to regenerated neurons, and microglia, which appear to provide signals to help regulate this regenerative response. The Mitchell lab is currently investigating how an inflammatory signaling cascade in microglia (mediated by a protein called MYD88) affects the Muller glial regenerative response in zebrafish retinas. The lab uses confocal microscopy to capture images of regenerating zebrafish retinas stained for markers of proliferation (PCNA), Muller glia (MG), microglia, and cell nuclei (DAPI). The resulting images show densely packed proliferating MG-derived progenitor cells that are challenging to quantify. Manual counts of the cells are tedious, time consuming, and subject to bias, so a semi-automated process using ImageJ’s Fiji software had been applied in an attempt to count the proliferating cells but was not able to sufficiently segment clusters of cells. Therefore, an image segmentation algorithm was developed by the Long computer science lab to better distinguish individual proliferating cells by using computer vision techniques and overlaying the DAPI stain with he PCNA stain. The computer vision techniques used were: unsharp masking, Canny edge detection, Otsu and multi-Otsu thresholding, local thresholding, and a morphological opening operation. The algorithm can segment cells in an image within 6-12 seconds using common PC hardware and can identify more cells than the current Fiji implementation. The algorithm provides a viable alternative to manual counting that is fast and efficient. Further work is recommended on manual counts, to accurately identify the program accuracy, and potentially developing segmentation algorithms for the DAPI and PCNA stains separately.
+                        </p>
+
+                        <div class="project-links">
+                            <a class="project-link" href="https://github.com/jlreedNIC/inbre-research-2023" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a class="project-link" href="https://isoptera.lcsc.edu/zfsegmentation/jreed_poster.pdf" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span>Poster</span>
+                            </a>
+                            <a class="project-link" href="https://doi.org/10.3389/fcell.2024.1495586" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span>Related Paper</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="timeline-container">
+                    <article class="timeline-content">
+                        <header>
+                            <h3>Project Vineheart. Data pipeline.</h3>
+                            <time class="timeline-date">Spring 2022</time>
+                        </header>
+
+                        <p style="color: #94A3B8; padding-top: 1rem;">Funding: Stone Scholar Award University of Idaho</p>
+
+                        <p>
+                            Abstract to come.
+                        </p>
+
+                        <div class="project-links">
+                            <a class="project-link is-disabled" href="https://github.com/jlreedNIC/nasa-research" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a class="project-link is-disabled" href="" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span>Paper</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>              
+
+            </div>
+        </main>
+        
+
+
+        <footer>
+            <div class="sidebar-bottom">
+                <a class="nav-child" href="contact.html" style="padding: 10px;">
+                    <i class="fa-solid fa-envelope">Contact</i>
+                </a>
+                <a class="nav-child" href="privacy.html" style="padding: 10px;">
+                    <i class="fa-solid fa-user-secret">Privacy</i>
+                </a>
+                <a class="nav-child" href="cookies.html" style="padding: 10px;">
+                    <i class="fa-solid fa-cookie-bite" >Cookies</i>
+                </a>
+            </div>
+        </footer>
+
+    </body>
+</html>
