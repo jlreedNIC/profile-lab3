@@ -230,7 +230,7 @@ p, h1, h2, h3, li, form {
     pointer-events: none;
 }
 
-.timeline-content p {
+.timeline-content p, details, summary{
     margin: 0 0 1.15rem;
     color: #CBD5E1;
     font-size: 0.92rem;
