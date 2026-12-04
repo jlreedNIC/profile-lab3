@@ -256,9 +256,9 @@ p, h1, h2, h3, li, form {
 }
 
 .language-badge {
-    border: 1px solid rgba(56, 189, 248, 0.35);
+    border: 1px solid #43fce054;
     background: rgba(11, 17, 32, 0.65);
-    color: #84b1eb;
+    color: #81ecdcc2;
 
 }
 
