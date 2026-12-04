@@ -1,72 +1,93 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>
-            Portfolio
-        </title>
+        <title>Personal Projects</title>
         <link rel="stylesheet" href="myStyle.css">
+        <script src="https://kit.fontawesome.com/9129363c04.js" crossorigin="anonymous"></script>
     </head>
     <body>
+
         <nav>
-            <div class="nav_container">
-                <div class="nav_child">
-                    <a class="nav_child" href="index.html">Home</a>
+            <div class="sidebar">
+                <div class="sidebar-inner">
+                    <a class="nav-child" href="index.html">Home</a>
+                    <a class="nav-child" href="research_projects.html">Research Projects</a>
+                    <a class="nav-child" href="classes.html">Classes</a>
+                    <a class="nav-child" href="portfolio.html">Personal Projects</a>
+                    <a class="nav-child" href="contact.html">CV</a>
                 </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="about.html">About</a>
-                </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="portfolio.html">Portfolio</a>
-                </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="contact.html">Contact</a>
-                </div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <a class="nav-child" href="contact.html" style="padding: 10px;">
+                    <i class="fa-solid fa-envelope">Contact</i>
+                </a>
+                <a class="nav-child" href="privacy.html" style="padding: 10px;">
+                    <i class="fa-solid fa-user-secret">Privacy</i>
+                </a>
+                <a class="nav-child" href="cookies.html" style="padding: 10px;">
+                    <i class="fa-solid fa-cookie-bite" >Cookies</i>
+                </a>
             </div>
         </nav>
 
         <div class="class_panel">
-            <h1>Portfolio</h1>
-            <p>
-                Here is a link to my <a class="current" href="https://github.com/jlreedNIC">GitHub</a>.
-            </p>
+            <h1>> view(jordan_reed.portfolio)</h1>
         </div>
 
         <main class="container">
             
-            <div >
-                <h2>> Research Related</h2>
+            <!--  -->
+            <div>
+                <h2>> Personal Projects</h2>
                 <!-- grid of projects -->
                 <div style="max-width: 90%; padding: 30px;">
                     <div class="grid">
                         <div class="grid-card">
-                            <h3><a class='link current' href="https://github.com/jlreedNIC/ai-masters-project">Analyzing Explainable AI Models on Valley Fever Incidence</a></h3>
-                            <p>Using decision trees and LSTMs to predict Valley Fever incidence in California.</p>
-                            <p>Completed May 2026</p>
+                            <h3><a href="https://github.com/jlreedNIC/python-review-website" class="card-link">Python Review Website</a></h3>
+
+                            <div class="project-links">
+                                <span class="project-badge inprogress-badge">In Progress</span>
+                                <span class="project-badge language-badge">HTML</span>
+                            </div>
+                            <p>A site designed as review for the Python test in CS 115 at NIC. Contains a series of puzzles designed to test concepts such as control flow, GitHub usage, and debugging.</p>
                         </div>
                         <div class="grid-card">
-                            <h3><a class='link current' href="https://github.com/jlreedNIC/climate-research-2025">Climate Similarity for Downy Mildew</a></h3>
-                            <p>Looking for ways to rank similar climates for use in predicting Downy Mildew incidence in vineyards.</p>
-                            <p>Summer 2025</p>
+                            <h3><a href="https://github.com/jlreedNIC/pneuma-builder" class="card-link">Pneuma Builder</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge inprogress-badge">In Progress</span>
+                                <span class="project-badge language-badge">Python</span>
+                            </div>
+                            <p>A personal app designed to encourage othes to work on building their pneuma (spirit) so they can be stronger in Christ.</p>
                         </div>
                         <div class="grid-card">
-                            <h3><a class='link current' href="https://github.com/jlreedNIC/nasa-research">Point Cloud Shape Alignment</a></h3>
-                            <p>Automatic point cloud alignment for use in automatic error detection on fabricated parts for aerospace manufacturing. Research funded by NASA Idaho Space Grant Consortium.</p>
-                            <p>Summer 2024</p>
+                            <h3><a href="https://github.com/jlreedNIC/cite165-class-exercise" class="card-link">Class Exercise for Linux System Administration</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">Python</span>
+                                <span class="project-badge language-badge">Shell</span>
+                            </div>
+                            <p>In class exercise designed for CITE 165 Linux System Administration at NIC. Designed to engage students in working with the Linux terminal to find a series of clues that leads to a "cereal" killer.</p>
                         </div>
                         <div class="grid-card">
-                            <h3><a class='link current' href="https://github.com/jlreedNIC/nasa-research">Image Segmentation on Proliferating Retinal Cells</a></h3>
-                            <p>Automatic segmentation of microglia in zebrafish retina. Research funded by NIH through Idaho INBRE.</p>
-                            <p>Summer 2023</p>
+                            <h3><a href="https://github.com/jlreedNIC/no-internet-messaging" class="card-link">No Internet Messaging System</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">Python</span>
+                            </div>
+                            <p>A program that allows for messaging without an internet connection. Requires network connection. Program works through use of a local MQTT broker.</p>
                         </div>
                         <div class="grid-card">
-                            <h3><a class='link current' href="">Project Vineheart. Data pipeline.</a></h3>
-                            <p>A data pipeline gathering remote sensor data for AI analyzation.</p>
-                            <p>Spring 2022</p>
+                            <h3><a href="https://github.com/jlreedNIC/RPG-game" class="card-link">RPG</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge inprogress-badge">In Progress (abandoned)</span>
+                                <span class="project-badge language-badge">C++</span>
+                            </div>
+                            <p>A text based rpg started in college after single programming class. Progress was made on updating code, but has since fallen into abandonment.</p>
                         </div>
 
                     </div>
                 </div>
-                
             </div>
 
             <div>
@@ -75,51 +96,62 @@
                 <div style="max-width: 90%; padding: 30px;">
                     <div class="grid">
                         <div class="grid-card">
-                            <p>here is one card</p>
+                            <h3><a href="https://github.com/jlreedNIC/Dread" class="card-link">Dread</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">C#</span>
+                                <span class="project-badge language-badge">Unity</span>
+                            </div>
+                            <p>A 2D sci-fi shooter built in Unity for CS 383 Software Engineering at UofI. This was built in a team of 3.</p>
                         </div>
                         <div class="grid-card">
-                            <p>here is another card</p>
+                            <h3><a href="https://github.com/jlreedNIC/provis-online-advising" class="card-link">Proviso Online Advising</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">HTML</span>
+                                <span class="project-badge language-badge">PHP</span>
+                                <span class="project-badge language-badge">JavaScript</span>
+                            </div>
+                            <p>An online career centered advising built for CS 360 Database Systems. Built in a team of 2.</p>
                         </div>
                         <div class="grid-card">
-                            <p>here is another card</p>
+                            <h3><a href="https://github.com/jlreedNIC/connect_four_ai" class="card-link">Connect Four</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">C++</span>
+                            </div>
+                            <p>A game of Connect Four built for CS 470 Artificial Intelligence at UofI. The goal was to create a basic game AI to play Connect Four. The program used minimax search, alph-beta pruning, and an evaluation heuristic to create a smart computer opponent. This program was created using the SFML graphics library.</p>
                         </div>
                         <div class="grid-card">
-                            <p>here is another card</p>
+                            <h3><a href="https://github.com/jlreedNIC/ccx-lexer-project" class="card-link">Lexical Analyzer</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">C++</span>
+                            </div>
+                            <p>A lexical analyzer built for CS 210 Programming Languages at NIC.</p>
                         </div>
                         <div class="grid-card">
-                            <h3>Project Title</h3>
-                            <p>here is another card</p>
+                            <h3><a href="https://github.com/jlreedNIC/5E-Encounter-Tracker" class="card-link">D&D 5E Encounter Tracker</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">C++</span>
+                            </div>
+                            <p>Built for CS 151 Computer Science II at NIC. An encounter tracker designed for tabletop RPG's, specifically D&D 5E, using the SFML graphics library.</p>
+                        </div>
+                        <div class="grid-card">
+                            <h3><a href="https://github.com/jlreedNIC/Tic-Tac-Toe-for-LC3" class="card-link">Tic-Tac-Toe in Assembly</a></h3>
+                            <div class="project-links">
+                                <span class="project-badge complete-badge">Complete</span>
+                                <span class="project-badge language-badge">Assembly</span>
+                            </div>
+                            <p>Built for CS 155 Computer Organization and Assembly Lanugage at NIC. This program allows for 2 people to play Tic-Tac-Toe on the LC3 simulator.</p>
                         </div>
 
                     </div>
                 </div>
             </div>
 
-            <div>
-                <h2>> Personal Projects</h2>
-                <!-- grid of projects -->
-                <div style="max-width: 90%; padding: 30px;">
-                    <div class="grid">
-                        <div class="grid-card">
-                            <p>here is one card</p>
-                        </div>
-                        <div class="grid-card">
-                            <p>here is another card</p>
-                        </div>
-                        <div class="grid-card">
-                            <p>here is another card</p>
-                        </div>
-                        <div class="grid-card">
-                            <p>here is another card</p>
-                        </div>
-                        <div class="grid-card">
-                            <h3>Project Title</h3>
-                            <p>here is another card</p>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
+            
 
             <!-- grid of projects
              <div class="grid">
@@ -149,17 +181,8 @@
         
 
         <footer>
-            <div class="nav_container">
-                <div class="nav_child">
-                    <a class="nav_child" href="terms.html">Terms and Conditions</a>
-                </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="privacy.html">Privacy Policy</a>
-                </div>
-                <div class="nav_child">
-                    <a class="nav_child" href="cookies.html">Cookie Policy</a>
-                </div>
-            </div>
+            <p style="color: #94A3B8; padding-right: 260px; font-size: small; text-align: right;">Made by Jordan Reed. All rights reserved.</p>
         </footer>
+
     </body>
 </html>

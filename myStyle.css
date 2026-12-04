@@ -103,26 +103,47 @@ body{
 
 .grid-card {
     background: #1E3045;
-    /* border: 1px solid rgb(20, 92, 2); */
+    border: 1px solid #0B1120;
     border-radius: 7px;
     padding: 1.5rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    position: relative;
     /* transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; */
 }
 
 .grid-card:hover {
-    transform: translateY(-5px);
-    border-color: rgb(157, 255, 133);
-    box-shadow: 0 12px 28px rgba(163, 163, 163, 0.45);
+    /* transform: translateY(-5px);
+    border: 3px solid #38BDF8;
+    box-shadow: 5px 5px 20px #29627a; */
+    border: 1px solid #5EEAD4;
+    transform: translateY(-1px);
+    
+    
 }
 
-.grid-card h3 {
+.grid-card a::before { /* make clickable */
+    content: "";
+    position: absolute;
+    top: 0px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+
+
+.grid-card h3, .card-link {
+    text-decoration: none;
     font-size: 1.2rem;
     margin-bottom: 0.5rem;
     margin-top: 0;
-    color: rgb(157, 255, 133);
+    color: #E2E8F0;
+}
+
+.grid-card p {
+    color: #CBD5E1;
 }
 
 p, h1, h2, h3, li, form {
@@ -205,6 +226,40 @@ p, h1, h2, h3, li, form {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
+}
+
+.project-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    /* border: 1px solid rgba(56, 189, 248, 0.35);
+    background: rgba(11, 17, 32, 0.65);
+    color: #E2E8F0; */
+    text-decoration: none;
+    font-size: 0.85rem;
+    /* transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease; */
+}
+
+.inprogress-badge {
+    border: 1px solid rgba(131, 131, 131, 0.35);
+    background: rgba(38, 40, 44, 0.65);
+    color: #a2a8ad;
+
+}
+
+.complete-badge {
+    border: 1px solid rgba(54, 243, 54, 0.35);
+    background: rgba(19, 48, 14, 0.65);
+    color: #9add95;
+}
+
+.language-badge {
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    background: rgba(11, 17, 32, 0.65);
+    color: #84b1eb;
+
 }
 
 .project-link {
