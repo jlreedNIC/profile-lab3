@@ -373,3 +373,11 @@ p, h1, h2, h3, li, form {
         padding-right: 1.25rem;
     }
 }
+
+.footer p {
+    color: #94A3B8; 
+    padding-right: 260px; 
+    font-size: small; 
+    text-align: right;
+    min-height: 100vh;
+}
